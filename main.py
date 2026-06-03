@@ -1,15 +1,15 @@
-function addTax(price) {
-  return price + 10;
-}
+def add_tax(price):
+    return price + 10
 
-function applyDiscount(price) {
-  return price - 5;
-}
 
-function calculateFinalPrice(price) {
-  let taxedPrice = addTax(price);
-  let finalPrice = applyDiscount(taxedPrice);
-  return finalPrice;
-}
+def apply_discount(price):
+    return price - 5
 
-console.log(calculateFinalPrice(100));
+
+def calculate_final_price(price):
+    taxed_price = add_tax(price)
+    final_price = apply_discount(taxed_price)
+    return final_price
+
+
+print(calculate_final_price(100))
